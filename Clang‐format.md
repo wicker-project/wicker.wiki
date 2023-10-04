@@ -14,4 +14,7 @@ Once both clang-format and the associated VS Code extension are installed, there
 * `"editor.formatOnSave": true,`
 * `"clang-format.executable": "/usr/bin/clang-format"`
 
-Now VS Code is configured to run clang-format every time a source or header file is saved by the editor.  
+Now VS Code is configured to run clang-format every time a source or header file is saved by the editor.
+
+## Parting notes
+If you are using a different version of Linux, there is a chance clang-format installed to a different location. You should be able to determine where it is with a `which clang-format` command. Use the full path given as the value for "clang-format.executable" instead of what is listed above.
