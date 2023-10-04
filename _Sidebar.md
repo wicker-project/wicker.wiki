@@ -11,4 +11,4 @@ Mischief managed!
 [designs]: https://github.com/wicker-project/wicker/wiki/Designs
 [archive]: https://github.com/wicker-project/wicker/wiki/Archive
 [clang-format]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90format
-[clang-tidy]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90format
+[clang-tidy]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90tidy
