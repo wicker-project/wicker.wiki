@@ -4,6 +4,7 @@ Mischief managed!
 * [Archive][archive]
 * [HOW TO][howto]
   * [Clang Format][clang-format]
+  * [Clang Tidy][clang-tidy]
 * [Designs][designs]
 
 [home]: https://github.com/wicker-project/wicker/wiki/wiki
