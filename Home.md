@@ -2,4 +2,4 @@
 
 ----
 
-Welcome to the tabby-tools wiki! This serves as the central documentation repository for all internal development concerns. If you are reading this, congratulations on being accepted to the secret club! The wiki is broken down into separate (self-explanatory) structures to aid in the navigation of our wealth of knowledge.
+Welcome to the Wicker wiki! This serves as the central documentation repository for all internal development concerns. If you are reading this, congratulations on being accepted to the secret club! The wiki is broken down into separate (self-explanatory) structures to aid in the navigation of our wealth of knowledge.
