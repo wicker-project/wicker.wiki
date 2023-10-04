@@ -11,7 +11,7 @@ Once both clang-format and the associated VS Code extension are installed, there
 1. Open VSCode and open the extensions tab `Ctrl+Shift+X`. select the installed clang-format extension.
 1. Click the little gear icon next to the uninstall option, and select the `Extension Settings` option from the drop down. Now in the top right of this new window, there is a little file icon with an arrow over it - click this to open the user `settings.json` file.
 1. At the end of what is already in this file, add the following lines:
-`"editor.formatOnSave": true,`
-`"clang-format.executable": "/usr/bin/clang-format"`
+`"editor.formatOnSave": true, 
+"clang-format.executable": "/usr/bin/clang-format"`
 
 Now VS Code is configured to run clang-format every time a source or header file is saved by the editor.  
