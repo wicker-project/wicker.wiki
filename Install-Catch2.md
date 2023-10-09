@@ -1,0 +1,2 @@
+# Overview
+This work has largely been documented by the good devs working on Catch2. Their install instructions are linked [here](https://github.com/catchorg/Catch2/blob/devel/docs/cmake-integration.md#installing-catch2-from-git-repository). Make sure to follow the "install from git-repository" option.
