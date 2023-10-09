@@ -14,4 +14,4 @@ Mischief managed!
 [archive]: https://github.com/wicker-project/wicker/wiki/Archive
 [clang-format]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90format
 [clang-tidy]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90tidy
-[catch2-install]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90tidy
+[catch2-install]: https://github.com/wicker-project/wicker/wiki/Install-Catch2
