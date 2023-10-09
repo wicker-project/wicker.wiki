@@ -5,6 +5,7 @@ Mischief managed!
 * [HOW TO][howto]
   * [Clang Format][clang-format]
   * [Clang Tidy][clang-tidy]
+  * [Install Catch2][catch2-install]
 * [Designs][designs]
 
 [home]: https://github.com/wicker-project/wicker/wiki/wiki
@@ -13,3 +14,4 @@ Mischief managed!
 [archive]: https://github.com/wicker-project/wicker/wiki/Archive
 [clang-format]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90format
 [clang-tidy]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90tidy
+[catch2-install]: https://github.com/wicker-project/wicker/wiki/Clang%E2%80%90tidy
