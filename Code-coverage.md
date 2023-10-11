@@ -12,7 +12,9 @@ I am running a Ubuntu 22.04 machine, and I already had access to gcov. Ensure yo
 
 # Running code coverage
 The first step is to build your targets. Navigate to your build folder and enter: 
+
 `cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS_DEBUG="-g -fprofile-arcs -ftest-coverage" && make`. 
+
 Upon successful completion, we need to generate the gcov report. We need to run our tests, and generate the gcov report from them with ctest using the following command: `ctest -T Test -T Coverage`. You should see a print out of your test results followed by a blurb about line coverage. Now that this test report is generated, we can load it into our IDE by opening the command palette (`ctrl+shift+p`) and search "Gcov viewer: Reload". This will import the gcov report in a form the extension can use. From there, you should see highlighting over all tested code.
 
 ## Single test coverage
